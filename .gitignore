@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+inputs/*.png
+results/masks/
+results/figure5_roi.png
+results/figure6_maps.png
+results/figure9_optimization.png
